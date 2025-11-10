@@ -6,7 +6,7 @@ export default function LandingPage() {
   return (
     <main>
       {/* Hero Section */}
-      <div className="min-h-screen flex flex-col container mx-auto">
+      <div className="min-h-screen flex flex-col container mx-auto px-3">
         <Header />
         <div className="flex flex-col items-center justify-center gap-y-8 flex-1 text-center px-4 py-20">
           <Badge className="text-sm">Developer-First Portfolio Builder</Badge>
@@ -46,7 +46,7 @@ export default function LandingPage() {
       </div>
 
       {/* Features Section */}
-      <section className="py-24 px-4 container mx-auto">
+      <section className="py-24 px-4 container mx-auto px-3">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold mb-4">
